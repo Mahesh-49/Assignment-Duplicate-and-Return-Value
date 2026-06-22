@@ -1,0 +1,50 @@
+1.Write a program to remove the duplicate from ["Hi","Hello","World"."Hello","Good"} and print the values.
+
+import java.util.LinkedHashSet;
+
+public class RemoveDuplicate {
+    public static void main(String[] args) {
+
+        String[] words = {"Hi", "Hello", "World", "Hello", "Good"};
+
+        LinkedHashSet<String> uniqueWords = new LinkedHashSet<>();
+
+        for (String word : words) {
+            uniqueWords.add(word);
+        }
+
+        for (String word : uniqueWords) {
+            System.out.println(word);
+        }
+    }
+}
+
+Output:
+Hi
+Hello
+World
+Good
+
+2.Write a program to set student name as a key and student mark will be value. For eg: student name : Devi should return value as 85. Use Map
+
+import java.util.HashMap;
+import java.util.Map;
+
+public class StudentMarks {
+    public static void main(String[] args) {
+
+        Map<String, Integer> student = new HashMap<>();
+
+      
+        student.put("Devi", 85);
+        student.put("Mahesh", 90);
+        student.put("Arun", 78);
+
+        
+        System.out.println("Devi Mark: " + student.get("Devi"));
+    }
+}
+
+Output:
+Devi Mark: 85
+
